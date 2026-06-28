@@ -1,0 +1,160 @@
+/* ---------------------------------------- */
+/* tablet */
+/* ---------------------------------------- */
+
+@media (max-width: 768px) {
+    header {
+        padding: 12px 16px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+    
+    .logo-header {
+        justify-content: center;
+    }
+    
+    .nav-principal {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .header-acoes {
+        justify-content: center;
+    }
+    
+    .banner-container {
+        height: 220px;
+    }
+    
+    .banner-overlay h2 {
+        font-size: 24px;
+    }
+    
+    .banner-overlay p {
+        font-size: 14px;
+    }
+    
+    .banner-overlay .btn-hero {
+        padding: 8px 24px;
+        font-size: 13px;
+    }
+    
+    .banner-pontos {
+        font-size: 12px;
+        padding: 4px 14px;
+    }
+    
+    .grid-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    
+    .card {
+        padding: 12px;
+    }
+    
+    .card img {
+        max-width: 100px;
+        height: 100px;
+    }
+    
+    .seletor-unidade {
+        flex-direction: column;
+    }
+    
+    .seletor-unidade select {
+        width: 100%;
+    }
+    
+    .titulo-pagina {
+        font-size: 22px;
+    }
+    
+    .abas-privacidade {
+        flex-direction: column;
+        border-bottom: none;
+        gap: 4px;
+    }
+    
+    .abas-privacidade button {
+        border-bottom: 2px solid #F0F2F5;
+        border-radius: 8px;
+    }
+    
+    .abas-privacidade button.ativo {
+        border-bottom-color: #0F4C5C;
+        background: rgba(15, 76, 92, 0.05);
+    }
+}
+
+/* ---------------------------------------- */
+/* celular */
+/* ---------------------------------------- */
+
+@media (max-width: 480px) {
+    .banner-container {
+        height: 180px;
+    }
+    
+    .banner-overlay h2 {
+        font-size: 18px;
+    }
+    
+    .banner-overlay p {
+        font-size: 11px;
+    }
+    
+    .banner-overlay .btn-hero {
+        padding: 6px 16px;
+        font-size: 11px;
+    }
+    
+    .banner-pontos {
+        font-size: 10px;
+        padding: 3px 10px;
+    }
+    
+    .grid-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .card h3 {
+        font-size: 13px;
+    }
+    
+    .card .preco {
+        font-size: 15px;
+    }
+    
+    .btn-add-card {
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
+        bottom: 10px;
+        right: 10px;
+    }
+    
+    .nav-principal a {
+        font-size: 12px;
+        padding: 4px 10px;
+    }
+    
+    .logo-nome,
+    .logo-destaque {
+        font-size: 14px;
+    }
+}
+
+/* ---------------------------------------- */
+/* desktop */
+/* ---------------------------------------- */
+
+@media (min-width: 1024px) {
+    .grid-cards {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .grid-recompensas {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
